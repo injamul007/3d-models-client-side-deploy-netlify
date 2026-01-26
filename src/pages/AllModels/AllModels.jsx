@@ -23,8 +23,8 @@ const AllModels = () => {
   };
 
   return (
-    <div>
-      <div className="text-2xl text-center font-bold"> All Models</div>
+    <div className="lg:px-0 md:px-6 px-6">
+      <h2 className="text-2xl text-center font-bold lg:pt-12 md:pt-8 pt-6"> All Models</h2>
       <p className=" text-center mb-10 ">Explore 3d models.</p>
 
       <form onSubmit={handleSearch} className="mb-10 text-center">

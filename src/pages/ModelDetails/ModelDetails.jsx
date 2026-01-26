@@ -1,4 +1,4 @@
-import { use } from "react";
+import { useContext } from "react";
 import { useEffect } from "react";
 import { Link, useNavigate, useParams } from "react-router";
 import Swal from "sweetalert2";
@@ -7,7 +7,7 @@ import { useState } from "react";
 
 const ModelDetails = () => {
   const navigate = useNavigate();
-  const { user } = use(AuthContext);
+  const { user } = useContext(AuthContext);
   const [model, setModel] = useState({});
   const [loading, setLoading] = useState(true);
   const { id } = useParams();
